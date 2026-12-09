@@ -1,6 +1,6 @@
 local dispenserPluggedIn = false
 local dispenserFill = true
-local thirst = 57
+local hydration = 57
 local tempWant = "cold"
 
 if dispenserPluggedIn == true then
@@ -21,6 +21,7 @@ if hydration <= 65 then
     print("press the tap for warm water")
   elseif tempWant == "cold" then
     print("press the tap for cold water")
+  end
 else
   print("fully hydrated")
 end
