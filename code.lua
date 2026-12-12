@@ -1,25 +1,25 @@
 local dispenserPluggedIn = false
-local dispenserFill = true
-local hydration = 57
-local tempWant = "cold"
+local dispenserFilled    = true
+local hydration          = 57
+local desiredTemp           = "cold"
 
 if dispenserPluggedIn == true then
   print("plugged in!")
 else
   print("plug it in")
 end
-if dispenserFill == true then
+if dispenserFilled == true then
   print("water jug filled!")
 else
   print("refill time!")
 end
 if hydration <= 65 then
   print("hydration time")
-  if tempWant == "hot" then
+  if desiredTemp == "hot" then
     print("press the tap for hot water")
-  elseif tempWant == "warm" then
+  elseif desiredTemp == "warm" then
     print("press the tap for warm water")
-  elseif tempWant == "cold" then
+  elseif desiredTemp == "cold" then
     print("press the tap for cold water")
   end
 else
