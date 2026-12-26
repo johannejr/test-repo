@@ -1,0 +1,129 @@
+2026-09-20T13:53:47.311560+0000
+Whoopsies! An unhandled exception has occurred.
+
+== Geode Information ==
+Loader Version: v5.10.1
+Platform: Android 15 arm64-v8a (SDK 35)
+Loader Commit: 7e41336
+Bindings Commit: 7f6c2a75
+Installed mods: 34
+Failed to load: 0
+
+== Exception Information ==
+Faulty Lib: libcocos2dcpp.so
+Faulty Mod: <Unknown>
+Instruction Address: 0x735ebf9a7c (libcocos2dcpp.so + 0xd15a7c)
+Signal: 11, code 1 (SIGSEGV: Segmentation Fault)
+Signal Detail: Could not access memory at 0xffffffffffffe8 (address not mapped to an object)
+
+== Stack Trace (the most important part) ==
+- libcocos2dcpp.so + 0xd15a7c
+- libcocos2dcpp.so + 0xd15fe8
+- libcocos2dcpp.so + 0xad51f4 (cocos2d::CCPrettyPrinter::visit(cocos2d::CCDictionary const*) + 0x5c)
+- libcocos2dcpp.so + 0xacc98c (cocos2d::CCNode::detachChild(cocos2d::CCNode*, bool) + 0x6c)
+- uproxide.textures.android64.so + 0x1dcb8 (TWSLayer::getTexturePacks(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> >) + 0xac)
+- uproxide.textures.android64.so + 0x1f538 (TWSLayer::onSort(cocos2d::CCObject*) + 0x138)
+- libcocos2dcpp.so + 0xaf5244 (cocos2d::CCMenuItem::activate() + 0x38)
+- 0x7709ec0710 (hook handler)
+- Geode.android64.so + 0x740004
+- 0x7709ec0710 (hook handler)
+- libcocos2dcpp.so + 0x575f2c (CCMenuItemSpriteExtra::activate() + 0xb8)
+- libcocos2dcpp.so + 0xaf180c (cocos2d::CCMenu::ccTouchEnded(cocos2d::CCTouch*, cocos2d::CCEvent*) + 0x34)
+- 0x7709ec07e0 (hook handler)
+- Geode.android64.so + 0x740780
+- 0x7709ec07e0 (hook handler)
+- alk.better-touch-prio.android64.so + 0x23614 (bool FuckTouchDispatcher::handleSingleTargetedHandlers<cocos2d::CCTargetedTouchHandler>(cocos2d::CCSet*, cocos2d::CCTouch*, cocos2d::CCEvent*, unsigned int, std::__ndk1::vector<FuckTouchDispatcher::ParentPath<cocos2d::CCTargetedTouchHandler>, std::__ndk1::allocator<FuckTouchDispatcher::ParentPath<cocos2d::CCTargetedTouchHandler> > > const&) + 0x6c)
+- alk.better-touch-prio.android64.so + 0x21970 (geode::modifier::AsStaticFunction_touches<FuckTouchDispatcher, void (FuckTouchDispatcher::*)(cocos2d::CCSet*, cocos2d::CCEvent*, unsigned int)>::Impl<void (FuckTouchDispatcher::*)(cocos2d::CCSet*, cocos2d::CCEvent*, unsigned int)>::function(FuckTouchDispatcher*, cocos2d::CCSet*, cocos2d::CCEvent*, unsigned int) + 0x268)
+- 0x7709ec8a60 (hook handler)
+- 0x7709ec8a60 (hook handler)
+- 0x7709ec8a60 (hook handler)
+- libcocos2dcpp.so + 0xb0a844 (cocos2d::CCEGLViewProtocol::handleTouchesEnd(int, int*, float*, float*, double) + 0x80)
+- Geode.android64.so + 0xa402bc (Java_com_geode_launcher_utils_GeodeUtils_internalTouchEvent + 0x4b8)
+- libart.so + 0x2c23a0 (art_quick_generic_jni_trampoline + 0x90)
+- libart.so + 0x72bfc0 (nterp_helper + 0xf30)
+- 0x73cda26442
+- libart.so + 0x71ddec (nterp1_op_invoke_static_range + 0x2c)
+- 0x73cda25ce4
+- libart.so + 0x71ddec (nterp1_op_invoke_static_range + 0x2c)
+- 0x73cd868b46
+- libart.so + 0x72b884 (nterp_helper + 0x7f4)
+- framework.jar + 0x1b56236 (android.opengl.GLSurfaceView$GLThread.guardedRun + 0x2a6)
+- libart.so + 0x72b884 (nterp_helper + 0x7f4)
+- framework.jar + 0x1b56a0c (android.opengl.GLSurfaceView$GLThread.run + 0x34)
+- libart.so + 0x2aaf94 (art_quick_invoke_stub + 0x264)
+- libart.so + 0x2a9268 (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*) + 0x94)
+- libart.so + 0x4e1a68 (art::Thread::CreateCallback(void*) + 0x568)
+- libc.so + 0x6b0f0 (__pthread_start(void*) + 0xc4)
+- libc.so + 0x5e0b4 (__start_thread + 0x40)
+
+== Register States ==
+x0: 0x3ffffffffffffff9
+x1: 0x735edfeb78
+x2: 0x1
+x3: 0x0
+x4: 0xffffffffffffffe8
+x5: 0x4
+x6: 0x80000000000000
+x7: 0x5f45444f45475b00
+x8: 0x735e9fa784
+x9: 0xffffffffff3924f0
+x10: 0x12
+x11: 0x27800f
+x12: 0x15c
+x13: 0x5e
+x14: 0x28f5c28f5c28f5c3
+x15: 0x7600d37900
+x16: 0x1
+x17: 0x771974d3c8
+x18: 0x40303260
+x19: 0xb400007570e14ac8
+x20: 0x735edfeb78
+x21: 0x1
+x22: 0x735deddaf0
+x23: 0x735dedf900
+x24: 0x2
+x25: 0xb400007570fabe40
+x26: 0xb400007570e14ab0
+x27: 0xb400007570e14ac0
+x28: 0xb4000074a0cfb66c
+fp: 0x735dedd9e0
+lr: 0x735ebf9fec
+sp: 0x735dedd9e0
+pc: 0x735ebf9a7c
+cpsr: 0x80001000
+
+== Installed Mods ==
+x | [v1.0.11] alk.allium
+x | [v1.0.20] alk.better-touch-prio
+x | [v1.0.4] alk.ime-input
+x | [v1.3.4] alphalaneous.alphas-ui-pack
+x | [v1.2.5] alphalaneous.alphas_geode_utils
+x | [v2.1.13] alphalaneous.editortab_api
+x | [v1.2.4] alphalaneous.good_grid
+x | [v1.1.1] alphalaneous.improved_song_browser
+x | [v1.0.5] alphalaneous.level-storage-api
+x | [v1.1.5] alphalaneous.tinker
+x | [v1.3.5] b1rtek.gddlintegration
+x | [v1.1.8] capeling.soggy-mod
+x | [v2.0.0] cvolton.level-id-api
+x | [v2.2.2] dankmeme.globed2
+x | [v1.3.0] deaen.gdrivebackup
+x | [v1.4.2] erymanthus.projectedstars
+x | [v1.1.3] firee.goldenbest
+x | [v3.7.1] fleym.nongd
+x | [v5.10.1] geode.loader
+x | [v1.23.3] geode.node-ids
+x | [v1.10.2] geode.texture-loader
+x | [v2.1.3] hiimjustin000.more_icons
+x | [v2.1.1] hjfod.backups
+x | [v1.5.0] hjfod.gmd-api
+x | [v1.3.3] itzkiba.better_progression
+x | [v2.1.2] mat.run-info
+x | [v1.1.17] minemaker0430.gddp_integration
+x | [v4.1.3] nwo5.better_editor_trail
+x | [v2.0.1] nwo5.silly-api
+x | [v1.1.1] prevter.imageplus
+x | [v5.1.0-beta.6] tobyadd.gdh
+x | [v2.1.14] uproxide.happy_textures
+x | [v2.1.4] uproxide.textures
+x | [v2.3.5] zhulis.blitzkrieg
