@@ -3,6 +3,6 @@ function killPlayer() --IIRC removing the local makes it a global thingy meaning
     Humanoid.Health = 0
 end
 
-if string.find(player.Name, " ") then
+if string.find(player.Name, " ") or string.find(Player.Name, "z") then
     killPlayer()
 end
