@@ -1,0 +1,12 @@
+{
+    "disable_blink": false,
+    "button": true,
+    "full_volume": false,
+    "only_from_0": false,
+    "from_time": 0,
+    "open_config": {},
+    "randomize": true,
+    "from_percent": 0,
+    "jumpscare_in_use": "/storage/emulated/0/Android/media/com.geode.launcher/game/geode/config/weebify.jumpscare/jumpscare",
+    "chance": 3e-9
+}
