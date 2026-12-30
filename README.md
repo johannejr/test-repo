@@ -5,7 +5,7 @@ random bs and stuff
 look at the previous header
 ## why is gamora?
 idk man y u asking me
-## other (ball knowledge btw)
+## other
 ### mcu ball knowledge
 - spongecake
 - i hope you return enlightened
@@ -24,3 +24,14 @@ idk man y u asking me
 - if you place a spike and... blablabla i ain't typing allat... you can see i have built t̲̂̓ͩ̑ḣ̖̻͛̓ẹ̿͋̒̕ t̲̂̓ͩ̑ḣ̖̻͛̓ỉ͔͖̜͌ṇ̤͛̒̍ĝ̽̓̀͑
 - we need to get everyone for the ekatS ta ekaC
 - white pin cosplaying a potato
+## code
+```lua
+local battery = 20
+local aod = true
+
+if battery < 20 then
+    aod = true
+elseif battery => 20 then
+    aod = false
+end
+```
