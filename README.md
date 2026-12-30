@@ -35,3 +35,5 @@ elseif battery => 20 then
     aod = false
 end
 ```
+## actually elite ball knowledge
+-"why?" (put your guesses as to what it references here: https://forms.gle/puWYaAbW7qLCi14x5 yeah that's all)
